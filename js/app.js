@@ -430,9 +430,12 @@ $("button.chat-button").on("click", function () {
     $("#msg_yes_q3").removeClass("hidden");
     scrollToBottom();
 
+    $("#agentBlock4").removeClass("hidden");
+    $("#agentBlock4 .agent-chat").prepend(typingEffect());
+    scrollToBottom();
+
     (async function () {
       await updatePhoneNumberReactive();
-      $("#agentBlock4 .agent-chat").prepend(typingEffect());
       runQualifiedSequence();
     })();
   }
