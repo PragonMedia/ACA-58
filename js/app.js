@@ -295,7 +295,7 @@ function loadImages() {
   });
 }
 
-let speed = 750;
+let speed = 300;
 
 loadImages();
 
